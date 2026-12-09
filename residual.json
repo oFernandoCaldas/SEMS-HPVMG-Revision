@@ -1,0 +1,12 @@
+{
+  "total": 321,
+  "night": 292,
+  "day": 29,
+  "min_kWh": 0.01,
+  "max_kWh": 0.05,
+  "mean_kWh": 0.02421232876712329,
+  "median_kWh": 0.02,
+  "night_PV_zero": 292,
+  "all_PV_zero": 308,
+  "day_aligned_positive": 29
+}

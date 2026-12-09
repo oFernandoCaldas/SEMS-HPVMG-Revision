@@ -1,0 +1,4 @@
+population,original,aligned,added,removed,energy_added_kWh,energy_removed_kWh,original_energy_kWh
+training,2881,3006,125,0,27.599999999999998,0.0,9142.869999999999
+main_paired,2823,2929,106,0,25.12,0.0,9111.27
+external_paired,311,339,28,0,6.2700000000000005,0.0,547.28

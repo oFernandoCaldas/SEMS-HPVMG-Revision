@@ -1,0 +1,9 @@
+model,variant,n_train,max_iter,convergence_warning,warnings
+KRR,original_refit,2881,,False,
+KRR,aligned_refit,3006,,False,
+MLP,original_refit,2881,2000.0,False,
+MLP,aligned_refit,3006,2000.0,False,
+SVR,original_refit,2881,,False,
+SVR,aligned_refit,3006,,False,
+XGBoost,original_refit,2881,,False,
+XGBoost,aligned_refit,3006,,False,
