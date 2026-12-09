@@ -24,3 +24,19 @@ The script uses the archived hourly solar zenith and meteorological validity fla
 `eligibility.csv`, `changed_*.csv`: mask counts and affected rows. `residual.json`, `residual_records.csv`: residual generation. `external_sensitivity.csv`, `external_predictions.csv`, `refit_diagnostics.csv`, `reproduction.csv`: frozen-model and fixed-hyperparameter refit sensitivity. `xgb_boundary_folds.csv`, `xgb_boundary_summary.csv`, `*_search_archive.csv`: internal boundary check and archived candidate lists. `nrmse.csv`: normalized errors. `environment.json`: environment and source fingerprints.
 
 The original source archives and original results should remain unchanged. If adopting the aligned filter as the new primary protocol, the complete original nested model-selection and evaluation procedure must be rerun; the supplemental fixed-parameter refits alone do not constitute a fully revised primary pipeline.
+
+## Supplementary Revision Audit
+
+Additional experiments addressing the third-round
+review comments for IEEE Latin America Transactions
+manuscript 10868 are available in the supplementary
+audit folder of the external evaluation repository:
+
+https://github.com/oFernandoCaldas/SEMS-HPVMG-External
+
+The audit includes GHI eligibility-filter sensitivity,
+residual generation characterization, hyperparameter
+boundary analysis, and normalized prediction errors.
+
+The original V3 pipeline, trained models, and primary
+evaluation results remain unchanged.
